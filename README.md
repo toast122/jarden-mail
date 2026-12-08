@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/toast122/jarden-mail/main/mail.json
 | `seeds` | Gift, whole Seeds (max 1 billion) |
 | `dewMinutes` | Gift: minutes of the player's current dew production (max 1,440) |
 | `decor` | Gift: a decoration id from the Garden catalog |
-| `action` | Optional button: `open:moonshop`, `open:boosts`, `open:garden`, `open:quests`, `open:calendar`, `open:upgrades`, `open:seeds`, `open:stats`, or `url:https://...` |
+| `action` | Optional button: `open:moonshop`, `open:boosts`, `open:garden`, `open:quests`, `open:calendar`, `open:welcome` (Tosk's Welcome Parcels), `open:upgrades`, `open:seeds`, `open:stats`, or `url:https://...` |
 | `actionLabel` | Text on that button |
 
 Every gift can be claimed once per player. Removing a letter from the file removes it from everyone's mailbox.
